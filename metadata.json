@@ -1,0 +1,6 @@
+{
+  "name": "Upgrade The Game",
+  "description": "An incremental game where you start with a broken text-only screen, then build and upgrade graphics, audio, UI, and gameplay mechanics in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
